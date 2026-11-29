@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+curseforge/release*/upload-attempt-*.json
+curseforge/release*/upload-response-*.txt

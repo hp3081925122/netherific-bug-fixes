@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "nourished_nether:netherrack_slab",
+    "nourished_nether:netherrack_stairs",
+    "nourished_nether:netherrack_wall"
+  ]
+}

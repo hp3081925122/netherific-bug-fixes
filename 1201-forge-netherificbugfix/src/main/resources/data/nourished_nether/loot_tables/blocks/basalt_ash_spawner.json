@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:block",
+  "pools": [],
+  "random_sequence": "nourished_nether:blocks/basalt_ash_spawner"
+}

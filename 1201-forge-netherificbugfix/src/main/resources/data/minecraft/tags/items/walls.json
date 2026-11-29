@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "nourished_nether:basalt_brick_wall",
+    "nourished_nether:basalt_wall",
+    "nourished_nether:gilded_blackstone_brick_wall",
+    "nourished_nether:netherrack_wall",
+    "nourished_nether:obsidian_brick_wall",
+    "nourished_nether:obsidian_wall",
+    "nourished_nether:polished_basalt_wall",
+    "nourished_nether:quartz_brick_wall",
+    "nourished_nether:quartz_wall",
+    "nourished_nether:sludge_brick_wall",
+    "nourished_nether:smooth_basalt_brick_wall",
+    "nourished_nether:smooth_basalt_wall",
+    "nourished_nether:smooth_quartz_wall",
+    "nourished_nether:smooth_soul_quartz_wall",
+    "nourished_nether:soul_quartz_brick_wall",
+    "nourished_nether:soul_quartz_wall",
+    "nourished_nether:warped_brick_wall"
+  ]
+}

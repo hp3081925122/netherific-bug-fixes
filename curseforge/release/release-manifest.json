@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "minecraft": "1.20.1",
+      "artifact": "E:\\模组\\发cf的模组\\AAA-MCR bug 修复\\丰饶下界bug修复\\1201-forge-netherificbugfix\\build\\libs\\netherificbugfix-1.20.1-forge-1.0.0.jar",
+      "sha256": "557b316fd1abca9bf8e4e69c6092fe40afd9f67ae50c900e674d7318840440bd",
+      "metadata": {
+        "changelog": "## 1.0.0\n\nInitial release of **Netherific Bug Fixes** for **Netherific** (`nourished_nether` / Phantasmic `0.2.5`).\n\n- **Soul Forge & Anti-Dupe**: Fixed output-slot item overwrite dupes, stack-limit overflows, reversed Soul Quartz Block fuel consumption (`del=1` / `re=4`), Soul Quartz Block fuel-slot insertion, `moveItemStackTo` Shift-click stack-merge validation (`MCR-61`), packet coordinate spoofing, `stillValid` distance/dimension checks, and unbound slot item loss on close.\n- **Necronium Tools & Death Protection**: Replaced Pickaxe-inheriting Necronium Axe/Shovel/Hoe with genuine `AxeItem`/`ShovelItem`/`HoeItem` subclasses (`956` durability, Necronium Ingot repair); fixed Totem of Undying wiping the opposite hand or failing to consume, broken `<= 300` durability tools reviving at `-1`, `Unbreakable` tool destruction, End-portal duplication, FakePlayer/cancelled-death mishandling, and `MCR-22` empty NBT tag pollution on Necronium Sword.\n- **Blocks, Maps & Worldgen**: Restored `MapColor` on 26 blocks and corrected `chiseled_warped_nether_bricks` (preserving transparent `basalt_ash_spawner`), removed hardcoded `PickaxeItem` harvest locks on 83 blocks (`MCR-08`), fixed 20 lighting/occlusion defects (`MCR-09`), fixed swapped Smooth Basalt slab/stairs/wall hardness & blast resistance (`1.25F, 4.2F`), fixed `Ghoulflower` 0% spawn survival on Soul Sand/Soil/Sludge, disabled duplicate `AshSpawner2Feature` and broken `ecto_biome_modifier`, restricted `glowing_obsidian_biome_modifier` to `#minecraft:is_nether`, and added `y < 120` & loaded-chunk safety so Basalt Ash Spawners cannot break the Nether bedrock roof.\n- **Gameplay, Effects, Core & Items**: Fixed `Raw/Cooked Hoglin Meat` `getDestroySpeed -> 0.0F` (`MCR-62`), protected natural `NoGravity` entities and reset flight-kick timers during Stasis (`MCR-25`), stopped Glowing Obsidian from burning dropped items/Creative/sneaking/Frost Walker players, fixed Enriched Soul Soil hoe tags & Fortune IV+, repaired Strange Elixir per-iteration rolls & Levitation branch, and hardened `workQueue` (yielding cleanly to `MCreator Optimizer`), `enqueueWork`, `PlayerVariables` sync, and `BlockEntity` capabilities.\n- **Datapacks & Built-in TOP Resource Pack**: Migrated 95 blocks to JSON loot tables with `survives_explosion` & Fortune on Rich Soul Sludge, restored vanilla `minecraft:red_nether_bricks` recipe plus dual-path Netherific red bricks recipe, added 29 standard block/item tags, repaired `strange_elixir_advancement` parent, fixed client particle drift/null safety & GUI static `guistate` leaks, and bundled full 153-key `en_us` / `zh_cn` localization in a `Pack.Position.TOP` override resource pack.\n\n---\n\n## 版本 1.0.0\n\n**Netherific Bug Fixes（丰饶下界漏洞修复）** 面向 **丰饶下界（Netherific / `nourished_nether` `0.2.5`）** 的首个正式发布版本。\n\n- **灵魂熔炉与防刷物**：修复产出槽跨物品覆写刷物、堆叠上限越界、灵魂石英块燃料扣减倒置（块 `1` / 锭 `4`）与放不进燃料槽的问题，修复 `moveItemStackTo` Shift 合并校验（`MCR-61`）、按钮网络包坐标伪造、`stillValid` 距离/维度校验与未绑定关闭吞物。\n- **死灵工具与死亡保护**：将错误继承镐类的死灵斧/锹/锄替换为真 `AxeItem`/`ShovelItem`/`HoeItem` 子类（`956` 耐久、死灵锭修复）；修复不死图腾清空另一只手或不消耗刷物、耐久 `<= 300` 碎裂工具复活成 `-1` 耐久、`Unbreakable` 物品被损毁、过末地门复制、假人/取消死亡误触发及死灵剑空 NBT 污染（`MCR-22`）。\n- **方块、地图与世界生成**：补齐 26 个方块 `MapColor` 并修正 `chiseled_warped_nether_bricks`（保留透明灰烬生成器），移除 83 个方块硬编码 `PickaxeItem` 挖掘检查（`MCR-08`），修复 20 个方块透光/遮挡缺陷（`MCR-09`），修正平滑玄武岩衍生方块硬度与抗爆写反（`1.25F, 4.2F`），修复鬼魂花在灵魂沙/土/污泥上生成率为 0，禁用重复 `AshSpawner2Feature` 与失效 `ecto_biome_modifier`，限制发光黑曜石仅在下界生成并加 `y < 120` 与已加载区块保护防止打穿下界基岩顶。\n- **玩法、效果、核心框架与物品**：修复生/熟疣猪兽肉 `getDestroySpeed -> 0.0F` 无法挖碎方块（`MCR-62`），修复静滞到期清除天然无重力并重置浮空计数防飞行检测踢线（`MCR-25`），防止发光黑曜石烧毁掉落物并保护创造/潜行/冰霜行者，修复富集灵魂土锄标签与时运 IV+ 掉落，修复奇异灵药漂浮分支不可达与维度限制，并加固 `workQueue`（自动避让 `MCreator Optimizer`）、并发 `enqueueWork`、`PlayerVariables` 同步与方块实体能力。\n- **数据包与顶层内置资源包**：95 个方块全面迁移至标准 JSON 战利品表（补齐 `survives_explosion` 与富集灵魂污泥时运），恢复原版 `minecraft:red_nether_bricks` 配方并新增双轨红砖配方，补齐 29 个标准标签与 `strange_elixir_advancement` 父节点，修复客户端粒子与 GUI 静态 `guistate` 泄漏，并通过 `Pack.Position.TOP` 内置覆盖包提供完整 153 键中英文（`en_us` / `zh_cn`）本地化。",
+        "changelogType": "markdown",
+        "displayName": "1.20.1-Forge-Netherific Bug Fixes-1.0.0",
+        "gameVersions": [
+          9990,
+          7498,
+          8326,
+          9638,
+          9639
+        ],
+        "releaseType": "release",
+        "relations": {
+          "projects": [
+            {
+              "slug": "netherific",
+              "type": "requiredDependency"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

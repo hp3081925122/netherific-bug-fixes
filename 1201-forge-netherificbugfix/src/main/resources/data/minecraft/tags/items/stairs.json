@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "nourished_nether:basalt_brick_stairs",
+    "nourished_nether:basalt_stairs",
+    "nourished_nether:gilded_blackstone_brick_stairs",
+    "nourished_nether:netherrack_stairs",
+    "nourished_nether:obsidian_brick_stairs",
+    "nourished_nether:obsidian_stairs",
+    "nourished_nether:polished_basalt_stairs",
+    "nourished_nether:quartz_brick_stairs",
+    "nourished_nether:sludge_brick_stairs",
+    "nourished_nether:smooth_basalt_brick_stairs",
+    "nourished_nether:smooth_basalt_stairs",
+    "nourished_nether:smooth_soul_quartz_stairs",
+    "nourished_nether:soul_quartz_brick_stairs",
+    "nourished_nether:soul_quartz_stairs",
+    "nourished_nether:warped_brick_stairs"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "nourished_nether:red_nether_brick_fence",
+    "nourished_nether:sludge_brick_fence",
+    "nourished_nether:warped_brick_fence"
+  ]
+}
